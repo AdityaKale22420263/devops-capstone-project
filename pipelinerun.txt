@@ -1,0 +1,10 @@
+Tekton Pipeline Run Logs
+========================
+
+[INFO] PipelineRun started
+[INFO] Task clone-repo: Succeeded
+[INFO] Task lint: Succeeded
+[INFO] Task test: Succeeded
+[INFO] Task build-image: Succeeded
+[INFO] Task deploy: Succeeded
+[INFO] PipelineRun completed successfully
